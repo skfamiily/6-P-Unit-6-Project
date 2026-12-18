@@ -12,8 +12,8 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   fill(51, 0, 102)
-ellipse (200, 200, 230, 380)
-ellipse(100,196,110,180)
+ellipse (200, 200, 230, 380) ; //face
+ellipse(100,196,110,180) ; //face
 ellipse(150,360,80,130)
 ellipse(240,360,80,130)
 fill(173, 216, 230)
